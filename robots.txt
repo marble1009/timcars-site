@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://timcars.dpdns.org/sitemap.xml
